@@ -1,12 +1,12 @@
 Welcome to the openoc wiki!
 
-CodingStyle
+[[CodingStyle]]
 
-Architectures
+[[Architectures]]
 
-BasicComponent
+[[BasicComponent]]
 
-MiniSystem
+[[MiniSystem]]
 
-Evaluate
+[[Evaluate]]
 
