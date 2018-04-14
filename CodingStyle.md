@@ -19,3 +19,7 @@ SystemVerilog
 ### Constraints
 
 ### Editor Settings
+* max 74 characters in one line;
+* signal name length less than 32 characters;
+* 2 space for indented instead of tab;
+ 
